@@ -103,3 +103,8 @@ tr.bes td{background:color-mix(in srgb,var(--altin) 10%,transparent)}
 tr.bes td:first-child{box-shadow:inset 3px 0 0 var(--altin)}
 details summary{min-height:32px;display:flex;align-items:center}
 @media(max-width:560px){.zaman b{display:block;min-width:0}}
+.tema{display:flex;align-items:center;justify-content:center;width:40px;height:40px;margin-left:4px;border:1px solid var(--cizgi);border-radius:8px;background:var(--kart);color:var(--murekkep-2);cursor:pointer}
+.tema:hover{color:var(--murekkep);border-color:var(--vurgu)}
+.tema .gunes{display:none}
+:root[data-theme=dark] .tema .ay{display:none}:root[data-theme=dark] .tema .gunes{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tema .ay{display:none}:root:not([data-theme=light]) .tema .gunes{display:block}}
